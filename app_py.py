@@ -5,7 +5,7 @@ Original file is located at
     https://colab.research.google.com/drive/1SBPer6gS1vFFdr9EoeSf0PklpSnEbhYv
 """
 
-# !pip install gradio python-docx
+!pip install gradio python-docx
 
 import gradio as gr
 import docx
